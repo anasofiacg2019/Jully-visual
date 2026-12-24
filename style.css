@@ -1,0 +1,1023 @@
+/* MENU SUPERIOR */
+
+.encabezado {
+     width: 100%;
+    height: 50px;
+
+    background-color: #F2E8E2;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5%;
+
+    margin: 0;
+    border: none;
+    box-shadow: none;
+
+    position: relative;
+    z-index: 10;
+     border-bottom: 5px solid #000000;
+}
+
+/* LOGO PNG */
+
+.logo img {
+    width: 75px;
+    height: auto;
+    display: block;
+}
+
+/* NAVEGACION */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #514943;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #E65B3F;
+}
+
+
+/* PORTADA */
+
+.portada {
+      width: 100%;
+    height: 1000px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.fondo-portada {
+    width: 100%;
+    height: 100%;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 1;
+}
+
+
+/* CONTENIDO DE PORTADA */
+
+.contenido-portada {
+    position: absolute;
+
+    left: 5.8%;
+    top: 33.5%;
+    width:100%;
+
+    margin-left:20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    z-index: 2;
+}
+
+
+/* RECUADRO DE TEXTO */
+
+.texto-portada {
+    width: 700px;
+    height:300px;
+
+    background-color: #F2E8E2;
+
+    padding: 12px 20px;
+    box-sizing: border-box;
+
+    border-radius: 30px;
+
+    color: #102B50;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.4;
+
+    margin-left:200px;
+}
+
+.texto-portada p {
+    margin: 10px 0;
+    font-size: 28px;
+}
+
+
+/* BOTON LEER MAS */
+
+.boton-portada {
+    width: 370px;
+    height: 52px;
+
+    background-color: #F2E8E2;
+    color: #171717;
+
+    border-radius: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+
+    margin-top: 100px;
+    margin-left: 200px;
+
+    transition: 0.3s;
+}
+
+.boton-portada:hover {
+    background-color: #E85B43;
+    color: white;
+    transform: scale(1.04);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+.cubo {
+      width: 100%;
+    height: 50px;
+
+    background-color: #F2E8E2;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5%;
+
+    margin: 0;
+    border: none;
+    box-shadow: none;
+
+    position: relative;
+    z-index: 10;
+     border-bottom: 5px solid #000000;
+}
+
+/* SECCIÓN SOBRE MÍ */
+
+.sobre-mi {
+    width: 100%;
+    min-height: 600px;
+
+    background-color: #000000;
+    color: #F2E8E2;
+
+    padding: 50px 6%;
+
+    font-family: 'Montserrat', sans-serif;
+    box-sizing: border-box;
+
+     display: grid;
+   grid-template-columns: 270px 1fr;
+column-gap: 85px;
+padding: 50px 7%;
+    grid-template-rows: auto auto auto auto;
+    align-items: start;
+}
+
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    width: 430px;
+}
+
+
+.uw {
+      width: 190%;
+    height: 130%;
+
+    grid-column: 1;
+    grid-row: 1 / 5;
+
+    margin-top: -100px;
+    margin-left: 0;
+}
+
+.presentacion h2,
+.columnas-info h2,
+.experiencia h2 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    font-family: "alfarn", sans-serif;
+font-weight: 400;
+font-style: normal;
+margin-left:200px;
+
+}
+
+.presentacion p {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-left:200px;
+    width:900px;
+    font-family: 'Montserrat', sans-serif;
+
+
+    
+}
+
+
+/* LÍNEA DIVISORIA */
+
+.linea-sobre-mi {
+    width: 96%;
+    height: 70px;
+
+    background-color: #F2E8E2;
+
+    margin-top: 50px;
+   transform:translateX(179px);
+    margin-bottom: 22px;
+}
+
+
+/* COLUMNAS */
+
+.columnas-info {
+      display: flex;
+    gap: 90px;
+    align-items: flex-start;
+
+    grid-column: 2;
+    grid-row: 3;
+}
+
+
+/* INTERESES */
+
+.intereses ul,
+.experiencia ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+     margin-left:200px;
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.intereses li::before,
+.experiencia li::before {
+    content: "• ";
+}
+
+
+/* PROGRAMAS */
+
+.iconos-programas {
+    display: flex;
+    gap: 5px;
+    margin-top: 22px;
+    margin-left: 80px;
+}
+
+.iconos-programas img {
+    width: 100px;
+    height: 100px;
+
+    object-fit: contain;
+}
+
+
+/* EXPERIENCIA */
+
+.experiencia {
+     margin-top: 22px;
+
+    grid-column: 2;
+    grid-row: 4;
+}
+
+/* PORTADA PORTAFOLIO */
+
+.portada-portafolio {
+    width: 100%;
+    height: 450px;
+
+    background: linear-gradient(
+        to bottom,
+       #000000 0%,
+        #222222 35%,
+        #777777 70%,
+         #FFFFFF 100%
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+
+/* CONTENIDO */
+
+.contenido-portafolio {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* TITULO */
+
+.contenido-portafolio h1 {
+    font-family: "alfarn", sans-serif;
+    font-size: 180px;
+    font-weight: 400;
+margin-top:60px;
+    color: #F2E8E2;
+
+    margin-bottom: 35px;
+}
+
+
+/* TEXTO */
+
+.contenido-portafolio p {
+    width: 430px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    MARGIN-TOP:20PX;
+
+    color:#000000;
+}
+
+
+/* FONDO DE LA GALERÍA */
+
+.galeria-portafolio {
+    width: 100%;
+    min-height: 600px;
+
+    background-color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    padding: 35px 0;
+    overflow: hidden;
+}
+
+
+/* VENTANA DEL CARRUSEL */
+
+.ventana-galeria {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* CARRUSEL */
+
+.carrusel {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+
+    transition: transform 0.6s ease;
+
+    padding: 35px 0;
+}
+
+
+/* TARJETAS */
+
+.tarjeta-proyecto {
+    flex: 0 0 680px;
+    max-width: 900px;
+    height: 460px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.85),
+        rgba(220,210,195,0.65),
+        rgba(255,255,255,0.75)
+    );
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 2px solid rgba(255,255,255,0.8);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 12px 25px rgba(0,0,0,0.18),
+        inset 0 0 25px rgba(255,255,255,0.65);
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+     transform: scale(0.82);
+    opacity: 0.45;
+
+    transition: 0.6s ease;
+}
+
+
+/* IMAGEN DEL PROYECTO */
+
+.imagen-proyecto {
+    width: 43%;
+    height: 340px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+}
+
+
+/* INFORMACIÓN */
+
+.info-proyecto {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+/* TÍTULO */
+
+.info-proyecto h2 {
+    width: 100%;
+
+    background-color: #F2E8E2;
+    color: #000000;
+
+    padding: 12px;
+    border-radius: 18px;
+
+    text-align: center;
+
+    font-family: "alfarn", sans-serif;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+
+/* DESCRIPCIÓN */
+
+.info-proyecto p {
+    width: 100%;
+
+    background-color: rgba(242,232,226,0.85);
+
+    padding: 20px;
+    border-radius: 22px;
+
+    box-sizing: border-box;
+
+    color: #171717;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+
+/* BOTÓN */
+
+.boton-proyecto {
+    width: 130px;
+    height: 40px;
+
+    background-color: #ffffff;
+    color: #102B50;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.boton-proyecto:hover {
+    background-color: #102B50;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+/* FLECHAS */
+
+.flecha {
+    width: 55px;
+    height: 55px;
+
+    background-color: white;
+    color: black;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 45px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    z-index: 5;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.flecha.izquierda {
+    left: 12%;
+}
+
+.flecha.derecha {
+    right: 12%;
+}
+
+.flecha:hover {
+    background-color: #F2E8E2;
+}
+
+
+.tarjeta-proyecto.activa {
+    transform: scale(1);
+    opacity: 1;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.22),
+        inset 0 0 25px rgba(255,255,255,0.7);
+}
+
+/* ===== CARRUSEL ===== */
+.carrusel {
+    --ancho: min(70vw, 950px);       /* tamaño de la tarjeta central */
+    position: relative;
+    width: 100%;
+    height: calc(var(--ancho) * 0.672 + 80px);
+    overflow: hidden;
+}
+
+.carrusel-tarjeta {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    width: var(--ancho);
+    aspect-ratio: 598 / 402;
+    container-type: inline-size;
+
+    display: flex;
+    align-items: center;
+    gap: 3.7cqw;
+    padding: 0 3.8cqw;
+
+    background: linear-gradient(145deg, #a89c89, #c4baab 55%, #e4dfd6);
+    border-radius: 24px;
+    box-shadow: 4px 6px 14px rgba(0,0,0,0.3);
+
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-50%) scale(0.6);
+    transition: transform 0.5s ease, filter 0.5s ease, opacity 0.5s ease;
+}
+
+/* TARJETA SELECCIONADA */
+.carrusel-tarjeta.activa {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(-50%) scale(1);
+    z-index: 2;
+}
+
+/* TARJETAS DE LOS LADOS: pequeñas y borrosas */
+.carrusel-tarjeta.izquierda,
+.carrusel-tarjeta.derecha {
+    opacity: 0.8;
+    filter: blur(4px);
+    pointer-events: auto;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.carrusel-tarjeta.izquierda { transform: translateX(-150%) scale(0.85); }
+.carrusel-tarjeta.derecha   { transform: translateX(50%) scale(0.85); }
+
+.carrusel-tarjeta img {
+    width: 41.5cqw;
+    height: 43.6cqw;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.carrusel-info {
+    width: 40cqw;
+    align-self: flex-start;
+    margin-top: 5cqw;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+.carrusel-info h2,
+.carrusel-info p {
+    background: rgba(255,255,255,0.45);
+    border-radius: 14px;
+    color: #000000;
+}
+
+.carrusel-info h2 {
+    padding: 2cqw 1cqw;
+    font-size: 4.2cqw;
+    font-weight: 900;
+    text-transform: uppercase;
+
+    font-family: "alfarn", sans-serif;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.carrusel-info p {
+    margin: 3.5cqw 0 5cqw;
+    padding: 3cqw;
+    text-align: left;
+    font-size: 1.7cqw;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.carrusel-info a {
+    display: inline-block;
+    padding: 1.3cqw 3.5cqw;
+    background: #ffffff;
+    border-radius: 8px;
+    color: #10194D;
+    font-size: 2.1cqw;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* FLECHAS */
+.carrusel-flecha {
+    position: absolute;
+    top: 50%;
+    z-index: 3;
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    font-size: 30px;
+    font-weight: 900;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+}
+
+.carrusel-flecha.anterior  { left: calc(50% - var(--ancho) * 0.54); }
+.carrusel-flecha.siguiente { left: calc(50% + var(--ancho) * 0.54); }
+
+
+/* ===== PIE DE PÁGINA ===== */
+.pie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    padding: 45px 6%;
+    background-color: #F2E8E2;
+    border-top: 8px solid #000000;
+    border-bottom: 2px solid #000000;
+    font-family: 'Montserrat', sans-serif;
+    color: #000000;
+}
+
+.pie-contacto {
+    max-width: 440px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.pie-redes {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.pie-redes img {
+    display: block;
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.pie-marca {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pie-marca img {
+    width: 270px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.pie-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.pie-form input {
+    width: 300px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 14px;
+    font-size: 20px;
+}
+
+.pie-form button {
+    width: 150px;
+    padding: 9px;
+    border: none;
+    border-radius: 10px;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ===== PÁGINA ILUSTRACIÓN ===== */
+.pag-ilu {
+    background-color: #EEE6E1;
+    border-top: 2px solid #000000;
+}
+
+.ilu-encabezado {
+    display: flex;
+    align-items: center;
+    gap: 7vw;
+    height: 20vw;
+    padding-left: 4vw;
+}
+
+.ilu-volver {
+    display: block;
+    width: 16vw;
+    transition: transform 0.3s;
+}
+
+.ilu-volver:hover {
+    transform: scale(1.15);
+}
+
+.ilu-volver img {
+    display: block;
+    width: 100%;
+}
+
+.ilu-encabezado h1 {
+    font-family: "alfarn", sans-serif;
+    font-weight: 400;
+    font-size: 9.5vw;
+    text-transform: uppercase;
+}
+
+.ilu-obra {
+    background-color: #000000;
+    padding: 7.4vw 0 3.7vw;
+}
+
+.ilu-obra img {
+    display: block;
+    width: 87%;
+    margin: 0 auto;
+}
+
+.ilu-titulo {
+    margin-top: 1vw;
+    padding: 3vw 0;
+    background: linear-gradient(to bottom, #000000 55%, #1f1f1f);
+    text-align: center;
+}
+
+.ilu-titulo h2 {
+    font-family: "alfarn", sans-serif;
+    font-weight: 400;
+    font-size: 8.5vw;
+    color: #F8FF70;
+}
+
+.ilu-texto {
+    padding: 3vw 7vw 5vw;
+}
+
+.ilu-texto p {
+    max-width: 80vw;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5vw;
+    font-weight: 700;
+    line-height: 1.9;
+    color: #000000;
+}
+
+/* ===== PERSONAJES ===== */
+.ilu-personajes {
+    display: flex;
+    align-items: flex-start;
+    background-color: #ffffff;
+    padding: 2vw 0 7vw;
+}
+
+.ilu-mujer {
+    width: 40vw;            /* tamaño de la mujer */
+    margin-left: 14vw;
+}
+
+.ilu-huevo {
+    width: 47vw;            /* tamaño del huevo */
+    margin: 4.4vw 0 0 11vw;
+}
+
+/* ===== BOCETOS PRÁCTICA LIBRE ===== */
+.ilu-bocetos img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ===== PÁGINA FOTOGRAFÍA ===== */
+.foto-retratos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #111111;
+    padding-bottom: 2.4vw;
+}
+
+.foto-retratos img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 278 / 364;
+    object-fit: cover;
+}
+
+.foto-titulo h2 {
+    font-size: 5.3vw;        /* más pequeño porque el título es largo */
+}
+
+.foto-titulo {
+    padding: 4.5vw 0;
+}
+
+/* ===== GALERÍA DE RETRATOS ===== */
+.galeria-retratos {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 478 / 806;   /* crece con el ancho de la pantalla */
+    background: linear-gradient(to bottom, #999999 0%, #ffffff 16%);
+}
+
+.galeria-retratos img {
+    position: absolute;
+    display: block;
+    height: auto;
+    max-width: none;
+    margin: 0;
+    object-fit: cover;
+}
+
+.galeria-retratos .retrato1 { left: 5%;    top: 3%;    width: 43.3%; aspect-ratio: 207 / 206; }
+.galeria-retratos .retrato2 { left: 54.6%; top: 4.6%;  width: 37%;   aspect-ratio: 177 / 206; }
+.galeria-retratos .retrato3 { left: 4.2%;  top: 31.1%; width: 41.6%; aspect-ratio: 199 / 232; }
+.galeria-retratos .retrato4 { left: 53.1%; top: 33.6%; width: 43.5%; aspect-ratio: 208 / 295; }
+.galeria-retratos .retrato5 { left: 5%;    top: 64.4%; width: 44.4%; aspect-ratio: 212 / 287; }
+
+
+/* ===== PÁGINA PACKAGING ===== */
+.pag-pack .ilu-volver { width: 5.5vw; }
+.pag-pack .ilu-encabezado h1 { text-transform: none; }
+.pag-pack .ilu-obra { padding: 0.8vw 0 6vw; }
+.pag-pack .ilu-obra img { width: 67%; }
+.pag-pack .ilu-titulo h2 { font-size: 6.5vw; }
+.pag-pack .ilu-texto { padding: 3vw 11vw 5vw; }
+
+@media (max-width: 700px) {
+    .pag-pack .ilu-volver { width: 9vw; }
+    .pag-pack .ilu-obra img { width: 90%; }
+    .pag-pack .ilu-texto p { font-size: 14px; }
+}
+
+/* ===== ENVOLTURA ===== */
+.pack-envoltura {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ===== ETIQUETA Y BOTELLA ===== */
+.pack-cafe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 3vw 2.2vw 3vw 3vw;
+}
+
+.pack-etiqueta {
+    display: block;
+    width: 43.5%;
+    height: auto;
+}
+
+.pack-botella {
+    display: block;
+    width: 49.3%;
+    height: auto;
+}
+
+
+/* ===== ACERCAMIENTO ===== */
+.pack-detalle {
+    background-color: #ffffff;
+    padding: 2vw 0 8vw;
+}
+
+.pack-detalle img {
+    display: block;
+    width: 49.5%;          /* tamaño de la imagen */
+    height: auto;
+    margin-left: 22%;      /* posición hacia la derecha */
+}
